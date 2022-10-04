@@ -30,5 +30,8 @@ To update:
 `cd libretech-wiring-tool`  
 `git pull origin master`  
 `make`  
+
+To enable overlays for 5in resistive HDMI screens  
+
 `sudo ldto merge spicc-ce1 spicc-ce1-ads7846-irq-22`  
 `sudo reboot`
