@@ -32,4 +32,11 @@ To update:
 To enable overlays for 5in resistive HDMI screens:  
 
 `sudo ldto merge spicc-ce1 spicc-ce1-ads7846-irq-22`  
-`sudo reboot`
+`sudo reboot`  
+
+Wifi Adapters:  
+
+[Realtek](https://hub.libre.computer/t/realtek-wifi-drivers/57)  
+
+![](https://m.media-amazon.com/images/I/512a22oP9cL._AC_SX679_.jpg)
+
