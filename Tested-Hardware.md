@@ -1,6 +1,4 @@
-Welcome to the Raspberry-Pi-Alternatives wiki!
-
-# ### Tested Hardware  
+Welcome to the Raspberry-Pi-Alternatives wiki!  
 
 ## ### Le Potato  
 [Libre Computer Le Potato](https://amzn.to/3SuL9N4)  
