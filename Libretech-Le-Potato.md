@@ -15,8 +15,8 @@ Welcome to the Raspberry-Pi-Alternatives wiki!
 ![](https://m.media-amazon.com/images/I/81VntSOynPL._AC_SX466_.jpg)  
 
 ### Resources  
-
-[Libre Computer Wiring Tool](https://github.com/libre-computer-project/libretech-wiring-tool)
+[Libre Computer Wiring Tool](https://hub.libre.computer/t/libre-computer-wiring-tool/40)  
+[Libre Computer Wiring Tool github](https://github.com/libre-computer-project/libretech-wiring-tool)  
 
 To install:
 
