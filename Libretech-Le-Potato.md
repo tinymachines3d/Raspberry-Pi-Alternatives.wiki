@@ -14,6 +14,21 @@ Welcome to the Raspberry-Pi-Alternatives wiki!
 
 ![](https://m.media-amazon.com/images/I/81VntSOynPL._AC_SX466_.jpg)  
 
-### Resources
+### Resources  
 
-[Libre Computer Wiring Tool](https://hub.libre.computer/t/libre-computer-wiring-tool/40)
+[Libre Computer Wiring Tool 3](https://github.com/libre-computer-project/libretech-wiring-tool)
+
+To install:
+
+``sudo apt install git``  
+``git clone https://github.com/libre-computer-project/libretech-wiring-tool.git``  
+``cd libretech-wiring-tool``  
+``sudo ./install.sh`` 
+ 
+To update:  
+
+`cd libretech-wiring-tool`  
+`git pull origin master`  
+`make`  
+`sudo ldto merge spicc-ce1 spicc-ce1-ads7846-irq-22`  
+`sudo reboot`
