@@ -16,7 +16,7 @@ Welcome to the Raspberry-Pi-Alternatives wiki!
 
 ### Resources  
 
-[Libre Computer Wiring Tool 3](https://github.com/libre-computer-project/libretech-wiring-tool)
+[Libre Computer Wiring Tool](https://github.com/libre-computer-project/libretech-wiring-tool)
 
 To install:
 
