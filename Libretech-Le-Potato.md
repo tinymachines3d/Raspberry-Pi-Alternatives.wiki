@@ -2,10 +2,10 @@ Welcome to the Raspberry-Pi-Alternatives wiki!
 
 # ### Tested Hardware  
 
-### Le Potato  
+## ### Le Potato  
 [Libre Computer Le Potato](https://amzn.to/3SuL9N4)  
 ![](https://m.media-amazon.com/images/I/81cHSFz1K8L._AC_SX679_.jpg)  
-### Touchscreens for Le Potato and KlipperScreen  
+### Touchscreens for KlipperScreen  
 [Waveshare 5inch Capacitive Touch Screen LCD](https://amzn.to/3BXoHFm) - [Documentation](https://www.waveshare.com/wiki/5inch_HDMI_LCD_(H))
 
 [Waveshare 5 Inch HDMI LCD](https://amzn.to/3ruN3Sa) - [Documentation](https://www.waveshare.com/wiki/5inch_HDMI_LCD)  
